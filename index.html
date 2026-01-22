@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fam Wallet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Fam Wallet</h1>
+  <p>Manage your money smartly</p>
+
+  <div class="card">
+    <h3>Available Balance</h3>
+    <h2>₹<span id="balance">0</span></h2>
+  </div>
+
+  <div class="card">
+    <input type="number" id="amount" placeholder="Enter amount" />
+
+    <select id="category">
+      <option value="Food">Food 🍔</option>
+      <option value="Travel">Travel 🚕</option>
+      <option value="Recharge">Recharge 📱</option>
+      <option value="Shopping">Shopping 🛍️</option>
+    </select>
+
+    <button class="add" onclick="addMoney()">Add Money</button>
+    <button class="spend" onclick="spendMoney()">Spend Money</button>
+  </div>
+
+  <div class="card">
+    <h3>Transaction History</h3>
+    <ul id="transactions"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
